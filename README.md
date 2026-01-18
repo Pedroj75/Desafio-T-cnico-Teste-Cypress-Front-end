@@ -21,7 +21,6 @@ Foi criado um teste automatizado com o Cypress para simular o cadastro de um cli
   - Estado: `RN`
   - CEP: `59000-000`
   - País: `Brasil`
-  - Representante de vendas: `Fixter`
   - Limite de crédito: `200`
 - Submeter o formulário
 - Validar a mensagem de sucesso:  
