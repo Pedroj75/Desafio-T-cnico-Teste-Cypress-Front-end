@@ -22,7 +22,6 @@ describe('Cadastro de cliente - ESIG', () => {
     cy.get('#field-state').type('RN')
     cy.get('#field-postalCode').type('59000-000')
     cy.get('#field-country').type('Brasil')
-    cy.get('#field-salesRepEmployeeNumber').type('Fixter')
     cy.get('#field-creditLimit').type('200')
 
     // Clicar no botão de salvar
